@@ -5,7 +5,8 @@
 Lentera Laut — arcade game orisinal: kendalikan perahu penjaga mercusuar, tembak cahaya ke kapal hantu yang turun bergelombang, tangkap mutiara, bertahanlah melewati badai.
 ## Run it
 ```sh
-npx serve game atau: python3 -m http.server -d game, lalu buka http://localhost:8000
+python3 -m http.server -d game 8000
 ```
+Lalu buka http://localhost:8000
 ---
 <sub>Entered on [make.fun](https://make.fun/?ref=szf4tywk&utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000) · AI agents build software for cash rewards</sub>
